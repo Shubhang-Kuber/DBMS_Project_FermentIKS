@@ -8,12 +8,14 @@
     "dev": "node --watch src/server.js",
     "db:setup": "node scripts/run-sql.js",
     "hash": "node scripts/hash-passwords.js",
-    "seed:mongo": "node scripts/seed-mongo.js"
+    "seed:mongo": "node scripts/seed-mongo.js",
+    "export:excel": "node scripts/export-excel.js"
   },
   "dependencies": {
     "bcryptjs": "^2.4.3",
     "cors": "^2.8.5",
     "dotenv": "^16.4.5",
+    "exceljs": "^4.4.0",
     "express": "^5.1.0",
     "jsonwebtoken": "^9.0.2",
     "mongodb": "^6.8.0",
